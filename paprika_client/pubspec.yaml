@@ -1,0 +1,20 @@
+name: paprika_client
+description: Flutter client for Paprika Streaming
+version: 0.1.0+1
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  fixnum: ^1.1.0
+  protobuf: ^3.1.0
+  web_socket_channel: ^2.4.0
+  collection: ^1.18.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true

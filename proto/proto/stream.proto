@@ -1,0 +1,40 @@
+syntax = "proto3";
+package paprika.stream;
+
+message PriceUpdate {
+  string symbol = 1;
+  string venue = 2;
+  int64  sequence_number = 3;
+  string price = 4;
+  string size = 5;
+  string side = 6;
+  string best_bid = 7;
+  string best_ask = 8;
+  string vwap = 9;
+  string cum_volume = 10;
+  string timeframe = 11;
+  string server_time = 12;
+}
+
+message Candle {
+  string symbol = 1;
+  string timeframe = 2;
+  string open_time = 3;
+  string close_time = 4;
+  string open = 5;
+  string high = 6;
+  string low  = 7;
+  string close = 8;
+  string volume = 9;
+}
+
+message Subscribe {
+  repeated string symbols = 1;
+  repeated string timeframes = 2;
+  bool include_candles = 3;
+}
+
+message Ack {
+  string status = 1;
+  string message = 2;
+}
